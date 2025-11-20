@@ -18,6 +18,7 @@ public class ProdutoService {
 
     public ProdutoService(ProdutoRepository produtoRepository) {
         this.repository = produtoRepository;
+
     }
 
     public List<ProdutoResponseDTO> listarTodos() {
